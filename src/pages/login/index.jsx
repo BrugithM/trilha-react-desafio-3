@@ -30,7 +30,7 @@ const Login = () => {
 
             alert('Usuário ou senha inválido')
         }catch(e){
-            //TODO: HOUVE UM ERRO
+            alert(new Error('Erro ao fazer login, tente novamente.'))
         }
     };
 
@@ -56,7 +56,7 @@ const Login = () => {
                 </form>
                 <Row>
                     <EsqueciText>Esqueci minha senha</EsqueciText>
-                    <CriarText>Criar Conta</CriarText>
+                    <CriarText onClick={() => navigate('/cadastro')}>Criar Conta</CriarText>
                 </Row>
                 </Wrapper>
             </Column>
